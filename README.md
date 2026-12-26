@@ -1,18 +1,21 @@
 # Librivo
 
-College Library Book Finder & Circulation System built with Streamlit.
+A college library book finder and circulation app built with Streamlit.
 
-## Features
-- **Student View:** Hybrid semantic (`all-mpnet-base-v2`) + TF-IDF + typo-tolerant search, key topics, and hold/reservation placement.
-- **Borrow a Book:** Self-service checkout desk with barcode input, loan tracking, renewals, and returns.
-- **Hidden Gems:** Discovery of overlooked high-value textbooks (bottom 25% borrow count).
-- **Librarian View:** Collection analytics, catalog audit, acquisition gaps, active holds, and live circulation monitoring.
+Try it here: [https://librivo.streamlit.app/](https://librivo.streamlit.app/)
 
-## Free Public Hosting (Streamlit Community Cloud)
-1. Push or upload all files in this folder to a **public GitHub repository**.
-2. Go to https://share.streamlit.io and sign in with GitHub.
-3. Click **Create app** -> choose your repository, branch `main`, and main file `app.py`.
-4. (Optional) Under **Advanced settings**, choose Python `3.12`.
-5. Click **Deploy** — you'll get a free public `*.streamlit.app` link anyone can open.
+## What it does
+- **Book Search (Student View):** Search books by topic, title, author, or rough idea — combines keyword search (TF-IDF), semantic matching (`all-mpnet-base-v2`), and typo tolerance. You can also see key topics and place holds on books that are currently checked out.
+- **Borrow & Return Desk:** Self-service checkout with barcode input (USB scanner or webcam), loan limits, due-date tracking, renewals, and returns.
+- **Hidden Gems:** Surfaces good textbooks that don't get borrowed often so they're easier to discover.
+- **Librarian View:** Collection stats, catalog audit checks, common search gaps, active holds, and live loan tracking.
 
-> Note: `circulation.db` is created automatically at runtime on free ephemeral storage, so loans/holds reset when the app sleeps or redeploys.
+## Running locally
+```bash
+git clone https://github.com/Balavignesh-TN/Library-Book-Recommender.git
+cd Library-Book-Recommender
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+*Note: Loan and hold records are stored in a local SQLite database (`circulation.db`), which resets on the live demo whenever the free server restarts or goes to sleep.*
