@@ -1,0 +1,86 @@
+book_id,title
+BK001,Database System Concepts (6th Edition)
+BK002,Database System Concepts - Sixth Edition
+BK003,Fundamentals of Database Systems
+BK004,Introduction to Algorithms (CLRS)
+BK005,Data Structures and Algorithms in C
+BK006,Operating System Concepts
+BK007,Modern Operating Systems
+BK008,Computer Networks
+BK009,Computer Networking: A Top-Down Approach
+BK010,"Compilers: Principles, Techniques, and Tools"
+BK011,Artificial Intelligence: A Modern Approach
+BK012,Pattern Recognition and Machine Learning
+BK013,Software Engineering: A Practitioner's Approach
+BK014,Computer Organization and Design
+BK015,GATE Computer Science and Information Technology
+BK016,GATE Tutor: Computer Science & IT
+BK017,Higher Engineering Mathematics
+BK018,Higher Engineering Mathematics (44th Edition)
+BK019,Advanced Engineering Mathematics
+BK020,Discrete Mathematics and Its Applications
+BK021,Linear Algebra and Its Applications
+BK022,Introduction to Probability and Statistics for Engineers
+BK023,Engineering Mechanics: Statics and Dynamics
+BK024,Vector Mechanics for Engineers: Statics and Dynamics
+BK025,Strength of Materials
+BK026,Mechanics of Materials
+BK027,Thermodynamics: An Engineering Approach
+BK028,Fundamentals of Engineering Thermodynamics
+BK029,Fluid Mechanics: Fundamentals and Applications
+BK030,Internal Combustion Engines
+BK031,Theory of Machines
+BK032,Heat and Mass Transfer: Fundamentals and Applications
+BK033,Manufacturing Science
+BK034,GATE Mechanical Engineering Guide
+BK035,Basic Electrical Engineering
+BK036,Electric Machinery Fundamentals
+BK037,Fundamentals of Electric Circuits
+BK038,Modern Power System Analysis
+BK039,Control Systems Engineering
+BK040,Automatic Control Systems
+BK041,Signals and Systems
+BK042,"Digital Signal Processing: Principles, Algorithms, and Applications"
+BK043,Electronic Devices and Circuit Theory
+BK044,Microelectronic Circuits
+BK045,Digital Design: With an Introduction to the Verilog HDL
+BK046,Surveying (Volume 1 & 2)
+BK047,Soil Mechanics and Foundations
+BK048,Reinforced Concrete Design
+BK049,Basic Civil Engineering
+BK050,Environmental Engineering
+BK051,Engineering Physics
+BK052,Concepts of Modern Physics
+BK053,Engineering Chemistry
+BK054,Quantitative Aptitude for Competitive Examinations
+BK055,A Modern Approach to Verbal & Non-Verbal Reasoning
+BK056,Basic Technical Communication
+BK057,Advanced Palaeontology of the Cambrian Era
+BK058,Obsolete Telex Switching Systems Handbook
+BK059,Rare Monograph on Sub-Arctic Geodesy
+BK060,Unindexed Laboratory Field Notes (Volume 4)
+BK061,"Software Engineering, 10th Edition"
+BK062,"Software Engineering: A Practitioner's Approach, 9th Edition"
+BK063,Clean Code: A Handbook of Agile Software Craftsmanship
+BK064,Clean Architecture: A Craftsman's Guide to Software Structure and Design
+BK065,The Clean Coder: A Code of Conduct for Professional Programmers
+BK066,"The Pragmatic Programmer: Your Journey to Mastery, 20th Anniversary Edition"
+BK067,"Code Complete, 2nd Edition"
+BK068,"Refactoring: Improving the Design of Existing Code, 2nd Edition"
+BK069,Design Patterns: Elements of Reusable Object-Oriented Software
+BK070,"Head First Design Patterns, 2nd Edition"
+BK071,Fundamentals of Software Architecture: An Engineering Approach
+BK072,Fundamentals of Software Engineering
+BK073,Software Engineering at Google: Lessons Learned from Programming Over Time
+BK074,Designing Data-Intensive Applications
+BK075,Domain-Driven Design: Tackling Complexity in the Heart of Software
+BK076,Implementing Domain-Driven Design
+BK077,Domain-Driven Design Distilled
+BK078,Patterns of Enterprise Application Architecture
+BK079,"Enterprise Integration Patterns: Designing, Building, and Deploying Messaging Solutions"
+BK080,"Building Microservices, 2nd Edition"
+BK081,Monolith to Microservices: Evolutionary Patterns to Transform Your Monolith
+BK082,Microservices Patterns: With Examples in Java
+BK083,"Continuous Delivery: Reliable Software Releases through Build, Test, and Deployment Automation"
+BK084,Site Reliability Engineering: How Google Runs Production Systems
+BK085,"Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow, 3rd Edition"

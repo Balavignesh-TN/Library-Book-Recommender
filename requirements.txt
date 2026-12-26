@@ -1,0 +1,10 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit
+pandas
+numpy
+altair
+pillow
+scikit-learn
+rapidfuzz
+torch==2.6.0+cpu
+sentence-transformers

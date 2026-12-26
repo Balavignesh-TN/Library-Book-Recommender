@@ -1,0 +1,66 @@
+# Demo Search Log: Synthetic Student Queries for Library Analytics
+# Total: 64 Realistic Student Search Queries
+database system concepts
+database management systems
+database management systems
+database management systems
+database management systems
+korth database
+tanenbaum operating systems
+operating systems concepts
+operating systems concepts
+operating systems concepts
+computer networks tanenbaum
+computer networks
+computer networks
+learn data structures and algorithms
+learn data structures and algorithms
+learn data structures and algorithms
+introduction to algorithms clrs
+introduction to algorithms clrs
+fluid mechanics cengel
+thermodynamics cengel
+thermodynamics engineering approach
+thermodynamics engineering approach
+heat and mass transfer cengel
+artificial intelligence modern approach
+artificial intelligence modern approach
+machine learning techniques
+machine learning techniques
+machine learning techniques
+deep learning computer vision
+deep learning computer vision
+clean code robert martin
+clean architecture robert martin
+microservices sam newman
+microservices architecture patterns
+microservices architecture patterns
+design patterns gang of four
+continuous delivery deployment
+gate mechanical engineering guide
+gate mechanical engineering guide
+gate mechanical engineering guide
+gate computer science guide
+gate computer science guide
+gate computer science guide
+quantitative aptitude competitive exams
+quantitative aptitude competitive exams
+signals and systems oppenheim
+signals and systems oppenheim
+electric circuits theory
+electric circuits theory
+basic electrical engineering
+reinforced concrete design
+reinforced concrete design
+soil mechanics foundations
+environmental engineering water quality
+engineering mathematics kreyszig
+engineering mathematics kreyszig
+ios swift app development
+ios swift app development
+ios swift app development
+ios swift app development
+cooking recipes
+modern art history
+modern art history
+french language learning

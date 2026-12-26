@@ -1,0 +1,6 @@
+circulation.db
+circulation.db-wal
+circulation.db-shm
+__pycache__/
+*.pyc
+.env

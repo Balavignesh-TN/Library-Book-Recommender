@@ -1,0 +1,3 @@
+books.csv binary
+book_embeddings_mpnet.npy binary
+book_embeddings_mpnet_hash.txt binary
